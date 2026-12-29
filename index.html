@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,121 +13,240 @@
   <meta name="theme-color" content="#6d3d52">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home"><span class="brand-mark">SA</span><span>STYLE <b>AVENUE</b><small>FASHION · BEAUTY · LIFESTYLE</small></span></a>
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a href="#home">Home</a><a href="#fashion">Fashion</a><a href="#beauty">Beauty</a>
-      <a href="#lifestyle">Lifestyle</a><a href="#write">Write for Us</a>
-    </nav>
-  </header>
 
-  <main id="home">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">THE STYLE EDIT</p>
-        <h1>Wear your confidence.<br><em>Live your style.</em></h1>
-        <p class="hero-text">Fashion inspiration, practical beauty advice and fresh lifestyle ideas — curated for curious, confident readers.</p>
-        <a class="button button-light" href="#latest">Explore articles <span>→</span></a>
+<header class="site-header">
+  <a class="brand" href="#home">
+    <span class="brand-mark">SA</span>
+    <span>STYLE <b>AVENUE</b>
+      <small>FASHION · BEAUTY · LIFESTYLE</small>
+    </span>
+  </a>
+
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+
+  <nav class="nav">
+    <a href="#home">Home</a>
+    <a href="#fashion">Fashion</a>
+    <a href="#beauty">Beauty</a>
+    <a href="#lifestyle">Lifestyle</a>
+    <a href="#write">Write for Us</a>
+  </nav>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">THE STYLE EDIT</p>
+    <h1>Wear your confidence.<br><em>Live your style.</em></h1>
+    <p class="hero-text">
+      Fashion inspiration, practical beauty advice and fresh lifestyle ideas — curated for curious, confident readers.
+    </p>
+    <a class="button button-light" href="#latest">Explore articles →</a>
+  </div>
+
+  <div class="hero-art" aria-label="Fashion editorial illustration">
+    <div class="sun"></div>
+    <div class="arch"></div>
+    <div class="model-shape"></div>
+    <div class="art-label">STYLE<br>IS YOURS</div>
+  </div>
+</section>
+
+<section class="intro section">
+  <p class="eyebrow">WELCOME TO STYLE AVENUE</p>
+  <h2>A little inspiration for<br><em>everyday living.</em></h2>
+  <p>Discover wearable trends, thoughtful styling tips and beauty ideas you can make your own.</p>
+</section>
+
+<section class="section categories" id="fashion">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">EXPLORE THE JOURNAL</p>
+      <h2>Browse by <em>category</em></h2>
+    </div>
+  </div>
+
+  <div class="category-grid">
+    <a class="category-card fashion-card" href="#latest">
+      <span>01 / STYLE</span>
+      <h3>Fashion</h3>
+      <p>Outfits, trends & styling guides</p>
+    </a>
+
+    <a class="category-card beauty-card" id="beauty" href="#latest">
+      <span>02 / GLOW</span>
+      <h3>Beauty</h3>
+      <p>Skincare, makeup & hair care</p>
+    </a>
+
+    <a class="category-card life-card" id="lifestyle" href="#latest">
+      <span>03 / LIVING</span>
+      <h3>Lifestyle</h3>
+      <p>Wellness, routines & inspiration</p>
+    </a>
+  </div>
+</section>
+
+<section class="section latest" id="latest">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">FRESH FROM THE JOURNAL</p>
+      <h2>Latest <em>stories</em></h2>
+    </div>
+  </div>
+
+  <div class="article-grid">
+
+    <article class="article-card">
+      <div class="article-image image-one">
+        <span>FASHION</span>
       </div>
-      <div class="hero-art" aria-label="Fashion editorial illustration">
-        <div class="sun"></div><div class="arch"></div><div class="model-shape"></div>
-        <div class="art-label">STYLE<br>IS YOURS</div>
+      <div class="article-body">
+        <p class="meta">WINTER FASHION · 5 MIN READ</p>
+        <h3>10 Latest Winter Fashion Trends for Women in 2027</h3>
+        <p>Discover the latest winter fashion trends for women.</p>
+        <a href="winter-fashion-trends-2027.html">Read Article →</a>
       </div>
-    </section>
+    </article>
 
-    <section class="intro section">
-      <p class="eyebrow">WELCOME TO STYLE AVENUE</p>
-      <h2>A little inspiration for<br><em>everyday living.</em></h2>
-      <p>Discover wearable trends, thoughtful styling tips and beauty ideas you can make your own.</p>
-    </section>
-
-    <section class="section categories" id="fashion">
-      <div class="section-heading"><div><p class="eyebrow">EXPLORE THE JOURNAL</p><h2>Browse by <em>category</em></h2></div></div>
-      <div class="category-grid">
-        <a class="category-card fashion-card" href="#latest"><span>01 / STYLE</span><h3>Fashion</h3><p>Outfits, trends & styling guides</p></a>
-        <a class="category-card beauty-card" id="beauty" href="#latest"><span>02 / GLOW</span><h3>Beauty</h3><p>Skincare, makeup & hair care</p></a>
-        <a class="category-card life-card" id="lifestyle" href="#latest"><span>03 / LIVING</span><h3>Lifestyle</h3><p>Wellness, routines & inspiration</p></a>
+    <article class="article-card">
+      <div class="article-image image-two">
+        <span>FASHION</span>
       </div>
-    </section>
-
-    <section class="section latest" id="latest">
-      <div class="section-heading"><div><p class="eyebrow">FRESH FROM THE JOURNAL</p><h2>Latest <em>stories</em></h2></div><span class="muted">Sample articles — replace with your own posts</span></div>
-      <div class="article-grid">
-        <article class="article-card"><div class="article-image image-one"><span>FASHION</span></div><div class="article-body"><p class="meta">STYLE GUIDE · 5 MIN READ</p><h3>How to Build a Versatile Everyday Wardrobe</h3><p>Start with timeless essentials, then add pieces that express your personal style.</p><a href="#write">Read more →</a></div></article>
-        <article class="article-card"><div class="article-image image-two"><span>BEAUTY</span></div><div class="article-body"><p class="meta">BEAUTY NOTES · 4 MIN READ</p><h3>A Simple, Consistent Skincare Routine</h3><p>A practical approach to caring for your skin without making your routine complicated.</p><a href="#write">Read more →</a></div></article>
-        <article class="article-card"><div class="article-image image-three"><span>LIFESTYLE</span></div><div class="article-body"><p class="meta">LIFESTYLE · 6 MIN READ</p><h3>Small Habits That Make Mornings Better</h3><p>Gentle, realistic ideas to help you begin the day with more intention.</p><a href="#write">Read more →</a></div></article>
+      <div class="article-body">
+        <p class="meta">STYLE GUIDE · 5 MIN READ</p>
+        <h3>How to Style Winter Outfits for Women in 2027</h3>
+        <p>Discover simple and stylish winter outfit ideas for every occasion.</p>
+        <a href="how-to-style-winter-outfits-2027.html">Read Article →</a>
       </div>
-    </section>
+    </article>
 
-    <section class="guest-section" id="write">
-      <div class="guest-copy"><p class="eyebrow">COLLABORATE WITH US</p><h2>Have a story<br>worth <em>sharing?</em></h2><p>We welcome original, useful articles about fashion, beauty and lifestyle. Share your idea with our editorial team.</p>
-        <ul><li>Original, unpublished content only</li><li>Helpful, reader-first writing</li><li>No spun, copied or misleading content</li><li>Links are reviewed editorially; publication is not guaranteed</li></ul>
+    <article class="article-card">
+      <div class="article-image image-three">
+        <span>LIFESTYLE</span>
       </div>
-      <form class="guest-form" id="guestForm">
-        <h3>Pitch your guest post</h3>
-        <label>Your name<input name="name" required placeholder="Full name"></label>
-        <label>Email address<input type="email" name="email" required placeholder="you@example.com"></label>
-        <label>Article topic<input name="topic" required placeholder="e.g. Summer fashion trends"></label>
-        <label>Short article idea<textarea name="idea" rows="4" required placeholder="Tell us what your article will cover..."></textarea></label>
-        <button class="button" type="submit">Prepare submission email →</button>
-        <p class="form-note">This starter form opens your email app. Add your real editorial email in script.js before publishing.</p>
-        <p class="form-status" aria-live="polite"></p>
-      </form>
-    </section>
+      <div class="article-body">
+        <p class="meta">LIFESTYLE · 6 MIN READ</p>
+        <h3>Small Habits That Make Mornings Better</h3>
+        <p>Gentle, realistic ideas to help you begin the day with more intention.</p>
+        <a href="#write">Read more →</a>
+      </div>
+    </article>
 
-    <section class="section about">
-      <p class="eyebrow">OUR EDITORIAL PROMISE</p><h2>Good style. Useful ideas.<br><em>Real value.</em></h2>
-      <p>Style Avenue is an independent fashion, beauty and lifestyle publication. Our goal is to publish clear, original and genuinely useful content for readers.</p>
-    </section>
-  </main>
+  </div>
+</section>
 
-  <footer class="footer">
-    <a class="brand brand-footer" href="#home"><span class="brand-mark">SA</span><span>STYLE <b>AVENUE</b><small>FASHION · BEAUTY · LIFESTYLE</small></span></a>
-    <p>Fashion, beauty & lifestyle inspiration.</p>
-    <div class="footer-links"><a href="#fashion">Categories</a><a href="#write">Write for Us</a><a href="mailto:YOUR-EMAIL@example.com">Contact</a></div>
-    <small>© <span id="year"></span> Style Avenue. Replace this demo brand with your own.</small>
-  </footer>
-  <script src="script.js"></script>
-</body>
-<section id="guest-post">
+<section class="guest-section" id="write">
+  <div class="guest-copy">
+    <p class="eyebrow">COLLABORATE WITH US</p>
+    <h2>Have a story<br>worth <em>sharing?</em></h2>
+    <p>
+      We welcome original, useful articles about fashion, beauty and lifestyle.
+      Share your idea with our editorial team.
+    </p>
+
+    <ul>
+      <li>Original, unpublished content only</li>
+      <li>Helpful, reader-first writing</li>
+      <li>No copied or misleading content</li>
+      <li>Links are reviewed editorially</li>
+    </ul>
+  </div>
+
+  <form class="guest-form" id="guestForm">
+    <h3>Pitch your guest post</h3>
+
+    <label>Your name
+      <input name="name" required placeholder="Full name">
+    </label>
+
+    <label>Email address
+      <input type="email" name="email" required placeholder="you@example.com">
+    </label>
+
+    <label>Article topic
+      <input name="topic" required placeholder="e.g. Winter fashion trends">
+    </label>
+
+    <label>Short article idea
+      <textarea name="idea" rows="4" required placeholder="Tell us what your article will cover..."></textarea>
+    </label>
+
+    <button class="button" type="submit">Prepare submission email →</button>
+
+    <p class="form-note">
+      This form opens your email app to prepare your submission.
+    </p>
+
+    <p class="form-status" aria-live="polite"></p>
+  </form>
+</section>
+
+<section class="section" id="guest-post">
+  <p class="eyebrow">WRITE FOR US</p>
   <h2>Paid Guest Posting</h2>
-  <p>Publish your fashion, beauty and lifestyle articles on Style Avenue.</p>
-  <p>We welcome quality guest post submissions from writers, brands and agencies.</p>
-  <h3>Submit Your Article</h3>
-  <p>For guest posting opportunities and publishing rates, contact us:</p>
-  <a href="mailto:YOUR-EMAIL@mehreenjavaid735@gmail.com">Contact Us</a>
-<h3>Guest Post Guidelines</h3>
-<ul>
-  <li>Articles must be original and plagiarism-free.</li>
-  <li>Content must be related to Fashion, Beauty or Lifestyle.</li>
-  <li>Articles must be informative and well-written.</li>
-  <li>No spam or misleading content.</li>
-  <li>All submissions are subject to review.</li>
-</ul>
-<section id="contact">
+
+  <p>
+    Publish your fashion, beauty and lifestyle articles on Style Avenue.
+    We welcome quality guest post submissions from writers, brands and agencies.
+  </p>
+
+  <h3>Guest Post Guidelines</h3>
+  <ul>
+    <li>Articles must be original and plagiarism-free.</li>
+    <li>Content must relate to Fashion, Beauty or Lifestyle.</li>
+    <li>Articles must be informative and well-written.</li>
+    <li>No spam or misleading content.</li>
+    <li>All submissions are subject to editorial review.</li>
+  </ul>
+
+  <p>For guest posting opportunities and publishing rates, contact us.</p>
+  <a class="button" href="#contact">Contact Us →</a>
+</section>
+
+<section class="section about">
+  <p class="eyebrow">OUR EDITORIAL PROMISE</p>
+  <h2>Good style. Useful ideas.<br><em>Real value.</em></h2>
+  <p>
+    Style Avenue is an independent fashion, beauty and lifestyle publication.
+    Our goal is to publish clear, original and genuinely useful content for readers.
+  </p>
+</section>
+
+<section class="section" id="contact">
+  <p class="eyebrow">GET IN TOUCH</p>
   <h2>Contact Us</h2>
   <p>Interested in publishing a guest post on Style Avenue?</p>
   <p>Contact us for guest posting opportunities and collaboration.</p>
-  <a href="mailto:YOUR-EMAIL@gmail.com">Email Us</a>
+  <a href="mailto:mehreenjavaid735@gmail.com">Email Us</a>
 </section>
-</section>
-<section>
-  <h2>Latest Article</h2>
-  <h3>10 Latest Winter Fashion Trends for Women in 2027</h3>
-  <p>Discover the latest winter fashion trends for women.</p>
-  <a href="winter-fashion-trends-2027.html">Read Full Article</a>
-</section>
-<section>
-  <h2>Latest Articles</h2>
 
-  <h3>10 Latest Winter Fashion Trends for Women in 2027</h3>
-  <p>Explore the latest winter fashion trends.</p>
-  <a href="winter-fashion-trends-2027.html">Read Article 1</a>
+</main>
 
-  <h3>How to Style Winter Outfits for Women in 2027</h3>
-  <p>Discover simple and stylish winter outfit ideas.</p>
-  <a href="how-to-style-winter-outfits-2027.html">Read Article 2</a>
-</section>
+<footer class="footer">
+  <a class="brand brand-footer" href="#home">
+    <span class="brand-mark">SA</span>
+    <span>STYLE <b>AVENUE</b>
+      <small>FASHION · BEAUTY · LIFESTYLE</small>
+    </span>
+  </a>
+
+  <p>Fashion, beauty & lifestyle inspiration.</p>
+
+  <div class="footer-links">
+    <a href="#fashion">Categories</a>
+    <a href="#write">Write for Us</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <small>© 2027 Style Avenue. All rights reserved.</small>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
 </html>
+
