@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,20 +8,165 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="google-site-verification" content="SDMRLRLrqFsR2MNxAIYQvvVy1MuYrtMJEpQJR3-890s" />
-  <title>Style Avenue | Fashion, Beauty & Lifestyle Trends</title>
-  <meta name="description" content="Discover the latest fashion trends, beauty tips, lifestyle ideas, outfit inspiration and guest posting opportunities at Style Avenue.">
+  <meta name="google-site-verification" content="SDMRLRLrqFsR2MNxAIYQvvVy1MuYrtMJEpQJR3-890s">
+
+  <title>Style Avenue | Fashion, Beauty, Lifestyle & Trends</title>
+  <meta name="description" content="Discover fashion trends, beauty tips, skincare, wellness, lifestyle inspiration, fitness, travel and productivity at Style Avenue. Explore original articles and guest posting opportunities.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#6d3d52">
+
+  <link rel="canonical" href="https://styleavenue-art.github.io/style-avenue/">
+
   <meta property="og:url" content="https://styleavenue-art.github.io/style-avenue/">
   <meta property="og:site_name" content="Style Avenue">
-  <link rel="canonical" href="https://styleavenue-art.github.io/style-avenue/">
-  <meta name="robots" content="index,follow">
   <meta property="og:title" content="Style Avenue | Fashion, Beauty & Lifestyle">
   <meta property="og:description" content="Fresh fashion ideas, beauty advice and lifestyle inspiration.">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#6d3d52">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .work-card {
+      background:
+      linear-gradient(0deg,rgba(30,15,25,.7),rgba(30,15,25,.1)),
+      url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900') center/cover;
+    }
+
+    .subcategory-section {background:#fbf8f5}
+
+    .subcategory-grid {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:20px;
+    }
+
+    .subcategory-card {
+      display:block;
+      background:#fff;
+      border:1px solid #eee3df;
+      box-shadow:0 8px 25px rgba(40,20,30,.06);
+      overflow:hidden;
+      transition:.3s;
+    }
+
+    .subcategory-card:hover {transform:translateY(-5px)}
+
+    .subcategory-card img {
+      display:block;
+      width:100%;
+      height:165px;
+      object-fit:cover;
+    }
+
+    .subcategory-card div {padding:15px}
+
+    .subcategory-card h3 {
+      font-family:'Playfair Display',serif;
+      color:#6d3d52;
+      margin:0 0 7px;
+    }
+
+    .subcategory-card p {
+      font-size:13px;
+      color:#746b70;
+      margin:0;
+    }
+
+    .extra-article-image {
+      display:flex;
+      align-items:end;
+      height:230px;
+      padding:16px;
+      background-size:cover;
+      background-position:center;
+    }
+
+    .extra-article-image span {
+      background:#fff;
+      padding:6px 9px;
+      font-size:9px;
+      letter-spacing:2px;
+    }
+
+    .extra-articles {background:#fff}
+
+    .guest-extra {
+      padding:65px 10%;
+      background:#fbf8f5;
+    }
+
+    .guest-extra h2,
+    .guest-extra h3 {
+      font-family:'Playfair Display',serif;
+      color:#6d3d52;
+    }
+
+    .guest-extra li {margin:9px 0}
+
+    .guest-extra .pricing-link {
+      display:inline-block;
+      margin-top:12px;
+      padding:13px 22px;
+      background:#6d3d52;
+      color:#fff;
+    }
+
+    .section-intro {
+      max-width:650px;
+      color:#746b70;
+      margin-bottom:28px;
+    }
+
+    .guest-form select {
+      width:100%;
+      display:block;
+      margin-top:6px;
+      padding:12px;
+      border:1px solid #eadfe3;
+      font:13px 'DM Sans',sans-serif;
+      background:white;
+    }
+
+    .footer-links {
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:15px;
+    }
+
+    @media(max-width:760px) {
+      .subcategory-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:12px;
+      }
+
+      .subcategory-card img {height:125px}
+
+      .subcategory-card h3 {font-size:17px}
+
+      .guest-extra {padding:50px 7%}
+    }
+
+    @media(max-width:420px) {
+      .subcategory-grid {grid-template-columns:1fr}
+      .subcategory-card img {height:180px}
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"Style Avenue",
+    "url":"https://styleavenue-art.github.io/style-avenue/",
+    "description":"Fashion, beauty, lifestyle and everyday inspiration."
+  }
+  </script>
 </head>
 
 <body>
@@ -40,12 +186,15 @@
     <a href="fashion.html">Fashion</a>
     <a href="beauty.html">Beauty</a>
     <a href="lifestyle.html">Lifestyle</a>
+    <a href="work-productivity.html">Work & Productivity</a>
     <a href="index.html#write">Write for Us</a>
+    <a href="index.html#guest-post">Paid Guest Posting</a>
   </nav>
 </header>
 
 <main id="home">
 
+<!-- ORIGINAL HERO -->
 <section class="hero">
   <div class="hero-copy">
     <p class="eyebrow">THE STYLE EDIT</p>
@@ -64,12 +213,16 @@
   </div>
 </section>
 
+<!-- ORIGINAL INTRO -->
 <section class="intro section">
   <p class="eyebrow">WELCOME TO STYLE AVENUE</p>
   <h2>A little inspiration for<br><em>everyday living.</em></h2>
-  <p>Discover wearable trends, thoughtful styling tips and beauty ideas you can make your own.</p>
+  <p>
+    Discover wearable trends, thoughtful styling tips and beauty ideas you can make your own.
+  </p>
 </section>
 
+<!-- MAIN CATEGORIES -->
 <section class="section categories" id="categories">
   <div class="section-heading">
     <div>
@@ -79,6 +232,7 @@
   </div>
 
   <div class="category-grid">
+
     <a class="category-card fashion-card" href="fashion.html">
       <span>01 / STYLE</span>
       <h3>Fashion</h3>
@@ -96,9 +250,80 @@
       <h3>Lifestyle</h3>
       <p>Wellness, routines & inspiration</p>
     </a>
+
+    <a class="category-card work-card" href="work-productivity.html">
+      <span>04 / GROWTH</span>
+      <h3>Work & Productivity</h3>
+      <p>Career, work habits & personal growth</p>
+    </a>
+
   </div>
 </section>
 
+<!-- NINE LIFESTYLE SUBCATEGORIES -->
+<section class="section subcategory-section">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">DISCOVER MORE</p>
+      <h2>Lifestyle <em>Collections</em></h2>
+    </div>
+  </div>
+
+  <p class="section-intro">
+    Explore personal growth, wellness, daily routines, food, travel, beautiful interiors, luxury living and fitness.
+  </p>
+
+  <div class="subcategory-grid">
+
+    <a class="subcategory-card" href="beauty-tips.html">
+      <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=700" alt="Beauty and skincare products" loading="lazy">
+      <div><h3>Beauty Tips</h3><p>Everyday beauty and skincare ideas.</p></div>
+    </a>
+
+    <a class="subcategory-card" href="personal-growth.html">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700" alt="Personal growth workspace" loading="lazy">
+      <div><h3>Personal Growth</h3><p>Confidence, habits and self-development.</p></div>
+    </a>
+
+    <a class="subcategory-card" href="wellness-self-care.html">
+      <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=700" alt="Wellness and self care" loading="lazy">
+      <div><h3>Wellness & Self Care</h3><p>Mindful routines and well-being.</p></div>
+    </a>
+
+    <a class="subcategory-card" href="daily-lifestyle.html">
+      <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=700" alt="Daily lifestyle inspiration" loading="lazy">
+      <div><h3>Daily Lifestyle</h3><p>Simple habits for everyday living.</p></div>
+    </a>
+
+    <a class="subcategory-card" href="food-healthy-living.htm">
+      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Healthy food" loading="lazy">
+      <div><h3>Food & Healthy Living</h3><p>Food inspiration and healthy habits.</p></div>
+    </a>
+
+    <a class="subcategory-card" href="travel-adventure.html">
+      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700" alt="Travel and mountain adventure" loading="lazy">
+      <div><h3>Travel & Adventure</h3><p>Destinations and travel inspiration.</p></div>
+    </a>
+
+    <a class="subcategory-card" href="home-interior.html">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="Home interior" loading="lazy">
+      <div><h3>Home & Interior</h3><p>Beautiful spaces and decor ideas.</p></div>
+    </a>
+
+    <a class="subcategory-card" href="luxury-lifestyle.html">
+      <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700" alt="Luxury lifestyle" loading="lazy">
+      <div><h3>Luxury Lifestyle</h3><p>Elegant living and timeless inspiration.</p></div>
+    </a>
+
+    <a class="subcategory-card" href="fitness-gym.html">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=700" alt="Fitness and gym" loading="lazy">
+      <div><h3>Fitness & Gym</h3><p>Workouts and active living.</p></div>
+    </a>
+
+  </div>
+</section>
+
+<!-- ORIGINAL THREE ARTICLES + EXISTING ARTICLES -->
 <section class="section latest" id="latest">
   <div class="section-heading">
     <div>
@@ -113,7 +338,6 @@
       <a class="article-image image-one" href="winter-fashion-trends-2027.html" aria-label="Read Winter Fashion Trends">
         <span>FASHION</span>
       </a>
-
       <div class="article-body">
         <p class="meta">WINTER FASHION · 5 MIN READ</p>
         <h3><a href="winter-fashion-trends-2027.html">10 Latest Winter Fashion Trends for Women in 2027</a></h3>
@@ -126,7 +350,6 @@
       <a class="article-image image-two" href="how-to-style-winter-outfits-2027.html" aria-label="Read How to Style Winter Outfits">
         <span>FASHION</span>
       </a>
-
       <div class="article-body">
         <p class="meta">STYLE GUIDE · 5 MIN READ</p>
         <h3><a href="how-to-style-winter-outfits-2027.html">How to Style Winter Outfits for Women in 2027</a></h3>
@@ -139,7 +362,6 @@
       <a class="article-image image-three" href="small-habits-mornings.html" aria-label="Read Small Habits That Make Mornings Better">
         <span>LIFESTYLE</span>
       </a>
-
       <div class="article-body">
         <p class="meta">LIFESTYLE · 6 MIN READ</p>
         <h3><a href="small-habits-mornings.html">Small Habits That Make Mornings Better</a></h3>
@@ -148,27 +370,108 @@
       </div>
     </article>
 
+    <article class="article-card">
+      <a class="extra-article-image" style="background-image:url('https://images.unsplash.com/photo-1612817288484-6f916006741a?w=900')" href="beauty-tips.html"><span>BEAUTY</span></a>
+      <div class="article-body">
+        <p class="meta">BEAUTY · SKINCARE</p>
+        <h3><a href="beauty-tips.html">Everyday Beauty Tips for Healthy Glowing Skin</a></h3>
+        <p>Simple beauty habits and skincare inspiration.</p>
+        <a href="beauty-tips.html">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a class="extra-article-image" style="background-image:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=900')" href="makeup-trends-2027.html"><span>BEAUTY</span></a>
+      <div class="article-body">
+        <p class="meta">BEAUTY · MAKEUP</p>
+        <h3><a href="makeup-trends-2027.html">Makeup Trends for 2027</a></h3>
+        <p>Explore fresh makeup inspiration and beauty looks.</p>
+        <a href="makeup-trends-2027.html">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a class="extra-article-image" style="background-image:url('https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=900')" href="skincare-routine.html"><span>BEAUTY</span></a>
+      <div class="article-body">
+        <p class="meta">BEAUTY · SKINCARE</p>
+        <h3><a href="skincare-routine.html">A Simple Skincare Routine</a></h3>
+        <p>Build a practical routine for everyday skin care.</p>
+        <a href="skincare-routine.html">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a class="extra-article-image" style="background-image:url('https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?w=900')" href="natural-beauty-tips.html"><span>BEAUTY</span></a>
+      <div class="article-body">
+        <p class="meta">BEAUTY · NATURAL CARE</p>
+        <h3><a href="natural-beauty-tips.html">Natural Beauty Tips</a></h3>
+        <p>Simple ideas for a thoughtful beauty routine.</p>
+        <a href="natural-beauty-tips.html">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a class="extra-article-image" style="background-image:url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900')" href="healthy-hair-care.html"><span>BEAUTY</span></a>
+      <div class="article-body">
+        <p class="meta">BEAUTY · HAIR CARE</p>
+        <h3><a href="healthy-hair-care.html">Healthy Hair Care Tips</a></h3>
+        <p>Hair care ideas and simple everyday routines.</p>
+        <a href="healthy-hair-care.html">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a class="extra-article-image" style="background-image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900')" href="luxury-lifestyle.html"><span>LIFESTYLE</span></a>
+      <div class="article-body">
+        <p class="meta">LIFESTYLE · LUXURY LIVING</p>
+        <h3><a href="luxury-lifestyle.html">The Art of Elegant Living</a></h3>
+        <p>Discover timeless style and luxury inspiration.</p>
+        <a href="luxury-lifestyle.html">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a class="extra-article-image" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=900')" href="fitness-gym.html"><span>FITNESS</span></a>
+      <div class="article-body">
+        <p class="meta">FITNESS · HEALTHY LIVING</p>
+        <h3><a href="fitness-gym.html">Fitness & Gym: A Healthier Lifestyle</a></h3>
+        <p>Workout inspiration and active living.</p>
+        <a href="fitness-gym.html">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="article-card">
+      <a class="extra-article-image" style="background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900')" href="work-productivity.html"><span>PRODUCTIVITY</span></a>
+      <div class="article-body">
+        <p class="meta">WORK · PERSONAL GROWTH</p>
+        <h3><a href="work-productivity.html">Smart Ways to Work Better</a></h3>
+        <p>Practical ideas for productivity and work-life balance.</p>
+        <a href="work-productivity.html">Read Article →</a>
+      </div>
+    </article>
+
   </div>
 </section>
 
+<!-- ORIGINAL WRITE FOR US SECTION + IMPROVED FORM -->
 <section class="guest-section" id="write">
   <div class="guest-copy">
     <p class="eyebrow">COLLABORATE WITH US</p>
     <h2>Have a story<br>worth <em>sharing?</em></h2>
     <p>
-      We welcome original, useful articles about fashion, beauty and lifestyle.
-      Share your idea with our editorial team.
+      We welcome original, useful articles about fashion, beauty, lifestyle, wellness, travel and related topics. Share your idea with our editorial team.
     </p>
     <ul>
       <li>Original, unpublished content only</li>
       <li>Helpful, reader-first writing</li>
       <li>No copied or misleading content</li>
       <li>Links are reviewed editorially</li>
+      <li>All submissions are subject to approval</li>
     </ul>
   </div>
 
   <form class="guest-form" id="guestForm">
-    <h3>Pitch your guest post</h3>
+    <h3>Submit Your Guest Post</h3>
 
     <label>Your name
       <input name="name" required placeholder="Full name">
@@ -178,8 +481,32 @@
       <input type="email" name="email" required placeholder="you@example.com">
     </label>
 
+    <label>Your website (optional)
+      <input type="url" name="website" placeholder="https://yourwebsite.com">
+    </label>
+
+    <label>Submission type
+      <select name="submission" required>
+        <option value="Free Guest Post">Free Guest Post</option>
+        <option value="Paid Guest Post">Paid Guest Post</option>
+        <option value="Sponsored Article">Sponsored Article</option>
+      </select>
+    </label>
+
+    <label>Article category
+      <select name="category" required>
+        <option>Fashion</option>
+        <option>Beauty</option>
+        <option>Lifestyle</option>
+        <option>Work & Productivity</option>
+        <option>Fitness & Wellness</option>
+        <option>Travel</option>
+        <option>Other</option>
+      </select>
+    </label>
+
     <label>Article topic
-      <input name="topic" required placeholder="e.g. Winter fashion trends">
+      <input name="topic" required placeholder="Your article title or topic">
     </label>
 
     <label>Short article idea
@@ -189,53 +516,63 @@
     <button class="button" type="submit">Prepare submission email →</button>
 
     <p class="form-note">
-      This form opens your email app to prepare your submission.
+      Your email app will open with your submission details ready to review and send.
     </p>
     <p class="form-status" aria-live="polite"></p>
   </form>
 </section>
 
-<section class="section" id="guest-post">
-  <p class="eyebrow">WRITE FOR US</p>
+<!-- PAID GUEST POSTING -->
+<section class="section guest-extra" id="guest-post">
+  <p class="eyebrow">PUBLISH WITH STYLE AVENUE</p>
   <h2>Paid Guest Posting</h2>
 
   <p>
-    Publish your fashion, beauty and lifestyle articles on Style Avenue.
-    We welcome quality guest post submissions from writers, brands and agencies.
+    Promote your brand, share your expertise or publish a relevant article on Style Avenue. We welcome quality submissions from writers, businesses, website owners and agencies.
   </p>
 
   <h3>Guest Post Guidelines</h3>
   <ul>
     <li>Articles must be original and plagiarism-free.</li>
-    <li>Content must relate to Fashion, Beauty or Lifestyle.</li>
-    <li>Articles must be informative and well-written.</li>
-    <li>No spam or misleading content.</li>
-    <li>All submissions are subject to editorial review.</li>
+    <li>Content must relate to our website categories.</li>
+    <li>Articles must be informative, useful and well-written.</li>
+    <li>No spam, misleading claims or harmful content.</li>
+    <li>External links are reviewed before publication.</li>
+    <li>Sponsored articles will be identified appropriately.</li>
+    <li>All submissions are subject to editorial review and approval.</li>
   </ul>
 
-  <p>For guest posting opportunities and publishing rates, contact us.</p>
-  <a class="button" href="#contact">Contact Us →</a>
+  <h3>Publishing Rates</h3>
+  <p>
+    Contact us for pricing, availability and sponsored publishing opportunities. Rates depend on the content and publishing requirements.
+  </p>
+
+  <a class="pricing-link" href="mailto:mehreenjavaid735@gmail.com?subject=Style%20Avenue%20Guest%20Posting%20Rates">
+    Contact Us for Pricing →
+  </a>
 </section>
 
+<!-- ORIGINAL ABOUT -->
 <section class="section about">
   <p class="eyebrow">OUR EDITORIAL PROMISE</p>
   <h2>Good style. Useful ideas.<br><em>Real value.</em></h2>
   <p>
-    Style Avenue is an independent fashion, beauty and lifestyle publication.
-    Our goal is to publish clear, original and genuinely useful content for readers.
+    Style Avenue is an independent fashion, beauty and lifestyle publication. Our goal is to publish clear, original and genuinely useful content for readers.
   </p>
 </section>
 
+<!-- ORIGINAL CONTACT -->
 <section class="section" id="contact">
   <p class="eyebrow">GET IN TOUCH</p>
   <h2>Contact Us</h2>
   <p>Interested in publishing a guest post on Style Avenue?</p>
   <p>Contact us for guest posting opportunities and collaboration.</p>
-  <a href="mailto:mehreenjavaid735@gmail.com">Email Us</a>
+  <a href="mailto:mehreenjavaid735@gmail.com">mehreenjavaid735@gmail.com</a>
 </section>
 
 </main>
 
+<!-- ORIGINAL FOOTER -->
 <footer class="footer">
   <a class="brand brand-footer" href="index.html#home">
     <span class="brand-mark">SA</span>
@@ -247,16 +584,61 @@
   <p>Fashion, beauty & lifestyle inspiration.</p>
 
   <div class="footer-links">
-    <a href="#categories">Categories</a>
-    <a href="#write">Write for Us</a>
-    <a href="#contact">Contact</a>
+    <a href="index.html#categories">Categories</a>
+    <a href="index.html#latest">Latest Articles</a>
+    <a href="index.html#write">Write for Us</a>
+    <a href="index.html#guest-post">Paid Guest Posting</a>
+    <a href="index.html#contact">Contact</a>
   </div>
 
-  <small>© 2027 Style Avenue. All rights reserved.</small>
+  <small>© <span id="year">2027</span> Style Avenue. All rights reserved.</small>
 </footer>
 
-<script src="script.js"></script>
+<!-- MENU AND GUEST FORM -->
+<script>
+  const menuButton = document.querySelector(".menu-toggle");
+  const nav = document.querySelector(".nav");
+
+  if (menuButton && nav) {
+    menuButton.addEventListener("click", function () {
+      const isOpen = nav.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+  }
+
+  const yearElement = document.getElementById("year");
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
+
+  const guestForm = document.getElementById("guestForm");
+
+  if (guestForm) {
+    guestForm.addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const data = new FormData(guestForm);
+
+      const subject = encodeURIComponent(
+        "Style Avenue Guest Post: " + data.get("topic")
+      );
+
+      const body = encodeURIComponent(
+        "Name: " + data.get("name") +
+        "\nEmail: " + data.get("email") +
+        "\nWebsite: " + (data.get("website") || "Not provided") +
+        "\nSubmission Type: " + data.get("submission") +
+        "\nCategory: " + data.get("category") +
+        "\nTopic: " + data.get("topic") +
+        "\n\nArticle Idea:\n" + data.get("idea")
+      );
+
+      window.location.href =
+        "mailto:mehreenjavaid735@gmail.com?subject=" +
+        subject + "&body=" + body;
+    });
+  }
+</script>
 
 </body>
 </html>
-
