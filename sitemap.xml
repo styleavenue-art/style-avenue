@@ -1,90 +1,24 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/fashion.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/beauty.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/lifestyle.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/beauty-tips.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/daily-lifestyle.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/fitness-gym.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/food-healthy-living.htm</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/healthy-hair-care.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/home-interior.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/how-to-style-winter-outfits-2027.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/luxury-lifestyle.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/makeup-trends-2027.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/natural-beauty-tips.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/personal-growth.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/skincare-routine.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/small-habits-mornings.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/travel-adventure.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/wellness-self-care.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/winter-fashion-trends-2027.html</loc>
-  </url>
-
-  <url>
-    <loc>https://styleavenue-art.github.io/style-avenue/work-productivity.html</loc>
-  </url>
-
+  <url><loc>https://styleavenue-art.github.io/style-avenue/</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/fashion.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/beauty.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/lifestyle.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/beauty-tips.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/daily-lifestyle.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/fitness-gym.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/food-healthy-living.htm</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/healthy-hair-care.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/home-interior.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/how-to-style-winter-outfits-2027.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/luxury-lifestyle.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/makeup-trends-2027.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/natural-beauty-tips.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/personal-growth.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/skincare-routine.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/small-habits-mornings.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/travel-adventure.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/wellness-self-care.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/winter-fashion-trends-2027.html</loc></url>
+  <url><loc>https://styleavenue-art.github.io/style-avenue/work-productivity.html</loc></url>
 </urlset>
-
