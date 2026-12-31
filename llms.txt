@@ -1,0 +1,19 @@
+# Style Avenue
+
+> Style Avenue is a fashion, beauty and lifestyle magazine.
+
+Website: https://styleavenue-art.github.io/style-avenue/
+
+## About
+Style Avenue shares useful articles, inspiration and ideas about fashion, beauty, wellness and everyday lifestyle.
+
+## Main Categories
+- Fashion: https://styleavenue-art.github.io/style-avenue/fashion.html
+- Beauty: https://styleavenue-art.github.io/style-avenue/beauty.html
+- Lifestyle: https://styleavenue-art.github.io/style-avenue/lifestyle.html
+
+## Guest Posting
+Style Avenue welcomes original guest article submissions related to fashion, beauty and lifestyle through its Write for Us page.
+
+## Content
+All articles are published on the official Style Avenue website.
