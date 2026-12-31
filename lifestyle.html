@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lifestyle | Style Avenue - Luxury Living, Health & Fitness</title>
+
+<meta name="description" content="Explore lifestyle inspiration, luxury living, travel, wellness, healthy food, gym, fitness, home decor and personal growth at Style Avenue.">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://styleavenue-art.github.io/style-avenue/lifestyle.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lifestyle | Style Avenue">
+<meta property="og:description" content="Discover beautiful living, wellness, travel, fitness and everyday inspiration.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200">
+<meta property="og:url" content="https://styleavenue-art.github.io/style-avenue/lifestyle.html">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #332b2d;
+  background: #fffdfc;
+  line-height: 1.7;
+}
+
+header {
+  background: #fff;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+  color: #6d3d52;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  gap: 23px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #44383d;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #a66a80;
+}
+
+.hero {
+  min-height: 480px;
+  background:
+  linear-gradient(rgba(20,15,18,.35),rgba(20,15,18,.45)),
+  url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1600') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+.hero-content {
+  max-width: 750px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px,7vw,70px);
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.hero a {
+  display: inline-block;
+  background: #6d3d52;
+  color: white;
+  padding: 12px 28px;
+  text-decoration: none;
+}
+
+.intro {
+  max-width: 850px;
+  margin: 65px auto 35px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.intro h2, .section-title {
+  font-family: 'Playfair Display', serif;
+  color: #6d3d52;
+  font-size: 35px;
+}
+
+.intro p {
+  color: #777;
+  margin-top: 12px;
+}
+
+.categories {
+  padding: 25px 7% 55px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+  gap: 13px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.category-grid a {
+  text-align: center;
+  padding: 17px 10px;
+  border: 1px solid #eadfe3;
+  color: #6d3d52;
+  text-decoration: none;
+  font-size: 13px;
+  background: #fff;
+  transition: .3s;
+}
+
+.category-grid a:hover {
+  background: #6d3d52;
+  color: white;
+}
+
+.section {
+  padding: 55px 7%;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  text-align: center;
+  color: #888;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 28px;
+}
+
+.article {
+  background: white;
+  border: 1px solid #eee8e9;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(50,30,40,.08);
+}
+
+.article img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.article-content {
+  padding: 22px;
+}
+
+.article-content small {
+  color: #a66a80;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.article h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  margin: 10px 0;
+  color: #4c3540;
+}
+
+.article p {
+  font-size: 13px;
+  color: #777;
+}
+
+.article a {
+  display: inline-block;
+  color: #8c5269;
+  margin-top: 14px;
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.fitness {
+  background: #f5eff1;
+  padding: 65px 7%;
+}
+
+.fitness-inner {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.fitness .section-title {
+  margin-bottom: 12px;
+}
+
+footer {
+  background: #33252d;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+footer a {
+  color: #e5b9c9;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 13px;
+}
+
+footer p {
+  font-size: 12px;
+  color: #ccc;
+  margin-top: 18px;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+    gap: 12px;
+  }
+  nav {
+    justify-content: center;
+    gap: 13px;
+  }
+  .hero {
+    min-height: 390px;
+  }
+  .section {
+    padding: 40px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">STYLE AVENUE</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#fashion">Fashion</a>
+    <a href="index.html#beauty">Beauty</a>
+    <a href="lifestyle.html">Lifestyle</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Live Beautifully</h1>
+    <p>Inspiration for a healthier, happier and more beautiful everyday life.</p>
+    <a href="#explore">Explore Lifestyle</a>
+  </div>
+</section>
+
+<section class="intro" id="explore">
+  <h2>A Beautiful Way of Living</h2>
+  <p>
+    Discover inspiration for modern living, personal growth, travel,
+    wellness, fitness, beautiful homes and everyday experiences.
+    Make every day more meaningful with Style Avenue.
+  </p>
+</section>
+
+<section class="categories">
+  <div class="category-grid">
+    <a href="#home">Home & Interior</a>
+    <a href="#travel">Travel & Adventure</a>
+    <a href="#food">Food & Healthy Living</a>
+    <a href="#daily">Daily Lifestyle</a>
+    <a href="#wellness">Wellness & Self Care</a>
+    <a href="#growth">Personal Growth</a>
+    <a href="#work">Work & Productivity</a>
+    <a href="#luxury">Luxury Lifestyle</a>
+    <a href="#fitness">Gym & Fitness</a>
+  </div>
+</section>
+
+<section class="section" id="home">
+  <h2 class="section-title">Home & Interior</h2>
+  <p class="section-description">Create spaces that feel beautiful, peaceful and inspiring.</p>
+  <div class="article-grid">
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800" alt="Elegant modern living room interior">
+      <div class="article-content">
+        <small>Home Inspiration</small>
+        <h3>Modern Home Decor Ideas for a Beautiful Space</h3>
+        <p>Discover elegant decor, thoughtful details and simple ways to refresh your home.</p>
+        <a href="#home">Explore More →</a>
+      </div>
+    </article>
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=800" alt="Minimalist home interior">
+      <div class="article-content">
+        <small>Interior Design</small>
+        <h3>Simple Ways to Create a Calm and Minimal Home</h3>
+        <p>Bring comfort and beauty into your everyday surroundings.</p>
+        <a href="#home">Explore More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="travel">
+  <h2 class="section-title">Travel & Adventure</h2>
+  <p class="section-description">Explore new destinations and make unforgettable memories.</p>
+  <div class="article-grid">
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800" alt="Beautiful mountain lake travel destination">
+      <div class="article-content">
+        <small>Travel Inspiration</small>
+        <h3>Beautiful Destinations to Add to Your Travel List</h3>
+        <p>Find inspiration for your next memorable adventure.</p>
+        <a href="#travel">Explore More →</a>
+      </div>
+    </article>
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Scenic outdoor travel landscape">
+      <div class="article-content">
+        <small>Adventure</small>
+        <h3>How to Plan a Relaxing and Memorable Trip</h3>
+        <p>Simple travel planning ideas for a smoother journey.</p>
+        <a href="#travel">Explore More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="food">
+  <h2 class="section-title">Food & Healthy Living</h2>
+  <p class="section-description">Enjoy nourishing food and build healthy everyday habits.</p>
+  <div class="article-grid">
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800" alt="Fresh healthy salad">
+      <div class="article-content">
+        <small>Healthy Food</small>
+        <h3>Fresh and Nutritious Food Ideas for Everyday Life</h3>
+        <p>Explore colourful meals and practical healthy eating inspiration.</p>
+        <a href="#food">Explore More →</a>
+      </div>
+    </article>
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800" alt="Healthy balanced meal">
+      <div class="article-content">
+        <small>Healthy Habits</small>
+        <h3>Building a Balanced and Healthy Daily Routine</h3>
+        <p>Small lifestyle changes that can support your wellbeing.</p>
+        <a href="#food">Explore More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="daily">
+  <h2 class="section-title">Daily Lifestyle</h2>
+  <p class="section-description">Make ordinary days more organised, enjoyable and meaningful.</p>
+  <div class="article-grid">
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800" alt="Peaceful morning coffee">
+      <div class="article-content">
+        <small>Everyday Living</small>
+        <h3>Simple Morning Habits for a Better Day</h3>
+        <p>Create a morning routine that brings calm and positive energy.</p>
+        <a href="#daily">Explore More →</a>
+      </div>
+    </article>
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=800" alt="Organised and beautiful workspace">
+      <div class="article-content">
+        <small>Daily Inspiration</small>
+        <h3>Easy Ways to Organise Your Everyday Life</h3>
+        <p>Practical ideas to make daily living simpler.</p>
+        <a href="#daily">Explore More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="wellness">
+  <h2 class="section-title">Wellness & Self Care</h2>
+  <p class="section-description">Make time for yourself and prioritise your overall wellbeing.</p>
+  <div class="article-grid">
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?w=800" alt="Peaceful yoga and wellness">
+      <div class="article-content">
+        <small>Self Care</small>
+        <h3>Self Care Rituals to Refresh Your Mind and Body</h3>
+        <p>Discover gentle ways to make personal wellbeing a priority.</p>
+        <a href="#wellness">Explore More →</a>
+      </div>
+    </article>
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800" alt="Meditation and mindfulness">
+      <div class="article-content">
+        <small>Mindfulness</small>
+        <h3>Finding More Peace in a Busy Everyday Life</h3>
+        <p>Explore mindfulness, relaxation and balanced living.</p>
+        <a href="#wellness">Explore More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="growth">
+  <h2 class="section-title">Personal Growth</h2>
+  <p class="section-description">Learn, grow and become a more confident version of yourself.</p>
+  <div class="article-grid">
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800" alt="Writing in a personal journal">
+      <div class="article-content">
+        <small>Personal Development</small>
+        <h3>Daily Habits That Support Personal Growth</h3>
+        <p>Build confidence and develop a positive mindset through small steps.</p>
+        <a href="#growth">Explore More →</a>
+      </div>
+    </article>
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?w=800" alt="Books for learning and personal growth">
+      <div class="article-content">
+        <small>Learning</small>
+        <h3>Why Continuous Learning Makes Life Better</h3>
+        <p>Explore ideas for learning new skills and expanding your knowledge.</p>
+        <a href="#growth">Explore More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <h2 class="section-title">Work & Productivity</h2>
+  <p class="section-description">Find inspiration to work smarter and manage your time.</p>
+  <div class="article-grid">
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800" alt="Modern productive workspace">
+      <div class="article-content">
+        <small>Productivity</small>
+        <h3>How to Create a Productive Workspace</h3>
+        <p>Make your work environment more comfortable and inspiring.</p>
+        <a href="#work">Explore More →</a>
+      </div>
+    </article>
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800" alt="Daily planning notebook">
+      <div class="article-content">
+        <small>Time Management</small>
+        <h3>Simple Planning Ideas for a More Organised Week</h3>
+        <p>Use practical planning habits to manage everyday responsibilities.</p>
+        <a href="#work">Explore More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="luxury">
+  <h2 class="section-title">Luxury Lifestyle</h2>
+  <p class="section-description">Discover elegance, experiences and the art of beautiful living.</p>
+  <div class="article-grid">
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800" alt="Elegant luxury living room">
+      <div class="article-content">
+        <small>Luxury Living</small>
+        <h3>Elegant Living: Simple Details That Feel Luxurious</h3>
+        <p>Explore timeless inspiration for a refined lifestyle.</p>
+        <a href="#luxury">Explore More →</a>
+      </div>
+    </article>
+    <article class="article">
+      <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=800" alt="Beautiful lifestyle experience">
+      <div class="article-content">
+        <small>Experiences</small>
+        <h3>Creating Meaningful and Memorable Experiences</h3>
+        <p>Discover the beauty of thoughtful moments and experiences.</p>
+        <a href="#luxury">Explore More →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="fitness" id="fitness">
+  <div class="fitness-inner">
+    <h2 class="section-title">Health, Gym & Fitness</h2>
+    <p class="section-description">
+      Move your body, build strength and make fitness part of your lifestyle.
+    </p>
+
+    <div class="article-grid">
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800" alt="Modern gym fitness equipment">
+        <div class="article-content">
+          <small>Gym & Workouts</small>
+          <h3>Beginner Gym Guide: Building a Strong Foundation</h3>
+          <p>Learn about workout basics, exercise consistency and gym confidence.</p>
+          <a href="#fitness">Explore More →</a>
+        </div>
+      </article>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800" alt="Strength training workout">
+        <div class="article-content">
+          <small>Strength Training</small>
+          <h3>Why Strength Training Belongs in Your Fitness Routine</h3>
+          <p>Discover the benefits of resistance training and building strength.</p>
+          <a href="#fitness">Explore More →</a>
+        </div>
+      </article>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800" alt="Personal fitness training">
+        <div class="article-content">
+          <small>Active Lifestyle</small>
+          <h3>Easy Ways to Stay Active Throughout the Week</h3>
+          <p>Find realistic ideas to add more movement to everyday life.</p>
+          <a href="#fitness">Explore More →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h2>STYLE AVENUE</h2>
+  <p>Fashion, Beauty & Lifestyle Inspiration</p>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="index.html#fashion">Fashion</a>
+    <a href="index.html#beauty">Beauty</a>
+    <a href="lifestyle.html">Lifestyle</a>
+  </div>
+  <p>© 2026 Style Avenue. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
