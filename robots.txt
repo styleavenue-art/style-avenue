@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://styleavenue-art.github.io/style-avenue/sitemap.xml
