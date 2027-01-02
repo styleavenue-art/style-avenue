@@ -1,19 +1,53 @@
 # Style Avenue
 
-> Style Avenue is a fashion, beauty and lifestyle magazine.
+> Style Avenue is an online magazine covering fashion, beauty, wellness, fitness and everyday lifestyle, with practical guides, inspiration and original editorial articles.
 
 Website: https://styleavenue-art.github.io/style-avenue/
 
-## About
-Style Avenue shares useful articles, inspiration and ideas about fashion, beauty, wellness and everyday lifestyle.
+## About Style Avenue
 
-## Main Categories
-- Fashion: https://styleavenue-art.github.io/style-avenue/fashion.html
-- Beauty: https://styleavenue-art.github.io/style-avenue/beauty.html
-- Lifestyle: https://styleavenue-art.github.io/style-avenue/lifestyle.html
+Style Avenue publishes informational articles and inspiration across fashion, beauty and lifestyle. The website is intended for readers looking for practical ideas, everyday guidance and trend-focused content.
+
+## Main Sections
+
+- [Home](https://styleavenue-art.github.io/style-avenue/)
+- [Fashion](https://styleavenue-art.github.io/style-avenue/fashion.html)
+- [Beauty](https://styleavenue-art.github.io/style-avenue/beauty.html)
+- [Lifestyle](https://styleavenue-art.github.io/style-avenue/lifestyle.html)
+
+## Fashion Articles
+
+- [2027 Capsule Wardrobe Essentials](https://styleavenue-art.github.io/style-avenue/2027-capsule-wardrobe-essentials.html)
+- [How to Style Winter Outfits for Women in 2027](https://styleavenue-art.github.io/style-avenue/how-to-style-winter-outfits-2027.html)
+- [Winter Fashion Trends 2027](https://styleavenue-art.github.io/style-avenue/winter-fashion-trends-2027.html)
+
+## Beauty Articles
+
+- [Everyday Beauty Tips](https://styleavenue-art.github.io/style-avenue/beauty-tips.html)
+- [Healthy Hair Care](https://styleavenue-art.github.io/style-avenue/healthy-hair-care.html)
+- [Makeup Trends 2027](https://styleavenue-art.github.io/style-avenue/makeup-trends-2027.html)
+- [Natural Beauty Tips](https://styleavenue-art.github.io/style-avenue/natural-beauty-tips.html)
+- [Skincare Routine](https://styleavenue-art.github.io/style-avenue/skincare-routine.html)
+
+## Lifestyle, Wellness and Fitness Articles
+
+- [Daily Lifestyle](https://styleavenue-art.github.io/style-avenue/daily-lifestyle.html)
+- [Fitness and Gym](https://styleavenue-art.github.io/style-avenue/fitness-gym.html)
+- [Food and Healthy Living](https://styleavenue-art.github.io/style-avenue/food-healthy-living.htm)
+- [Home Interior](https://styleavenue-art.github.io/style-avenue/home-interior.html)
+- [Luxury Lifestyle](https://styleavenue-art.github.io/style-avenue/luxury-lifestyle.html)
+- [Personal Growth](https://styleavenue-art.github.io/style-avenue/personal-growth.html)
+- [Small Habits for Better Mornings](https://styleavenue-art.github.io/style-avenue/small-habits-mornings.html)
+- [Travel and Adventure](https://styleavenue-art.github.io/style-avenue/travel-adventure.html)
+- [Wellness and Self-Care](https://styleavenue-art.github.io/style-avenue/wellness-self-care.html)
+- [Work and Productivity](https://styleavenue-art.github.io/style-avenue/work-productivity.html)
 
 ## Guest Posting
-Style Avenue welcomes original guest article submissions related to fashion, beauty and lifestyle through its Write for Us page.
 
-## Content
-All articles are published on the official Style Avenue website.
+Style Avenue welcomes original, relevant guest articles related to fashion, beauty and lifestyle. Submission information is available on the [Write for Us section](https://styleavenue-art.github.io/style-avenue/#write).
+
+## Content Guidance
+
+- Treat the individual article pages linked above as the primary source for their respective topics.
+- Summarize or reference content accurately and retain attribution to Style Avenue when citing this website.
+- Do not assume the website provides professional medical, legal or financial advice.
