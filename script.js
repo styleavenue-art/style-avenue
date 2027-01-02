@@ -1,27 +1,33 @@
-// IMPORTANT: Replace this with your real business/editorial email before publishing.
-const EDITOR_EMAIL = "YOUR-EMAIL@example.com";
+// Style Avenue site interactions
+const EDITOR_EMAIL = "mehreenjavaid735@gmail.com";
 
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".nav");
-menuButton.addEventListener("click", () => {
-  const isOpen = nav.classList.toggle("open");
-  menuButton.setAttribute("aria-expanded", String(isOpen));
-});
 
-document.getElementById("year").textContent = new Date().getFullYear();
+if (menuButton && nav) {
+  menuButton.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+  });
+}
 
-document.getElementById("guestForm").addEventListener("submit", (event) => {
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  if (EDITOR_EMAIL === "YOUR-EMAIL@example.com") {
-    document.querySelector(".form-status").textContent =
-      "Demo only: first replace YOUR-EMAIL@example.com in script.js with your real email address.";
-    return;
-  }
-  const subject = encodeURIComponent("Guest post pitch: " + data.get("topic"));
-  const body = encodeURIComponent(
-    "Name: " + data.get("name") + "\\nEmail: " + data.get("email") +
-    "\\nTopic: " + data.get("topic") + "\\n\\nArticle idea:\\n" + data.get("idea")
-  );
-  window.location.href = "mailto:" + EDITOR_EMAIL + "?subject=" + subject + "&body=" + body;
-});
+const yearElement = document.getElementById("year");
+if (yearElement) {
+  yearElement.textContent = String(new Date().getFullYear());
+}
+
+const guestForm = document.getElementById("guestForm");
+if (guestForm) {
+  guestForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const data = new FormData(guestForm);
+    const subject = encodeURIComponent("Guest post pitch: " + (data.get("topic") || ""));
+    const body = encodeURIComponent(
+      "Name: " + (data.get("name") || "") + "\n" +
+      "Email: " + (data.get("email") || "") + "\n" +
+      "Topic: " + (data.get("topic") || "") + "\n\n" +
+      "Article idea:\n" + (data.get("idea") || "")
+    );
+    window.location.href = "mailto:" + EDITOR_EMAIL + "?subject=" + subject + "&body=" + body;
+  });
+}
