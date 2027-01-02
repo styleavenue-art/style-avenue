@@ -42,6 +42,15 @@ Style Avenue publishes informational articles and inspiration across fashion, be
 - [Wellness and Self-Care](https://styleavenue-art.github.io/style-avenue/wellness-self-care.html)
 - [Work and Productivity](https://styleavenue-art.github.io/style-avenue/work-productivity.html)
 
+## Site Information and Policies
+
+- [About Style Avenue](https://styleavenue-art.github.io/style-avenue/about.html)
+- [Contact Style Avenue](https://styleavenue-art.github.io/style-avenue/contact.html)
+- [Privacy Policy](https://styleavenue-art.github.io/style-avenue/privacy-policy.html)
+- [Terms and Conditions](https://styleavenue-art.github.io/style-avenue/terms-and-conditions.html)
+- [XML Sitemap](https://styleavenue-art.github.io/style-avenue/sitemap.xml)
+- [Robots.txt](https://styleavenue-art.github.io/style-avenue/robots.txt)
+
 ## Guest Posting
 
 Style Avenue welcomes original, relevant guest articles related to fashion, beauty and lifestyle. Submission information is available on the [Write for Us section](https://styleavenue-art.github.io/style-avenue/#write).
